@@ -126,7 +126,7 @@ Output as a numbered list. No commentary.
 
 ## License
 
-MIT
+MITNC-1.0 (MIT + NO CLAUDE)
 
 ---
 
